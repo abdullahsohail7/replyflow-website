@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-white: #FAFAFA;
+  --color-primary-charcoal: #111111;
+  --color-accent-purple: #7C5CFF;
+  --color-accent-coral: #FF6B6B;
+  --color-accent-teal: #2EC4B6;
+
+  --font-family-sans: Inter, system-ui, sans-serif;
+  --font-family-display: Satoshi, Inter, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#FAFAFA] text-[#111111] antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-accent-purple via-accent-coral to-accent-teal bg-clip-text text-transparent;
+  }
+
+  .glass {
+    @apply bg-white/60 backdrop-blur-xl border border-white/20;
+  }
+}
