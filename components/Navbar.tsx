@@ -25,9 +25,11 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-accent-purple to-accent-coral" />
-            <span className="text-xl font-semibold">ReplyFlow</span>
+          <div className="flex items-center">
+            <span className="text-2xl font-bold tracking-tight">
+              <span className="gradient-text">Repl</span>
+              <span className="text-[#111111]">AI</span>
+            </span>
           </div>
 
           {/* Navigation Links */}

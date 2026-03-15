@@ -7,7 +7,7 @@ export default function Solution() {
     {
       number: '01',
       title: 'New Review Detected',
-      description: 'ReplyFlow monitors your Google Business Profile 24/7 for new reviews.',
+      description: 'ReplAI monitors your Google Business Profile 24/7 for new reviews.',
       color: 'from-accent-purple to-accent-coral',
     },
     {

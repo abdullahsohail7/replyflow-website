@@ -24,9 +24,11 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-6 gap-12 mb-16">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-accent-purple to-accent-coral" />
-              <span className="text-2xl font-bold">ReplyFlow</span>
+            <div className="flex items-center mb-4">
+              <span className="text-3xl font-bold tracking-tight">
+                <span className="gradient-text">Repl</span>
+                <span className="text-[#111111]">AI</span>
+              </span>
             </div>
             <p className="text-gray-600 mb-6 leading-relaxed">
               AI-powered Google review reply automation for modern businesses.
@@ -70,7 +72,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-gray-100">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="text-sm text-gray-500">
-              © 2024 ReplyFlow. All rights reserved.
+              © 2024 ReplAI. All rights reserved.
             </div>
             <div className="flex items-center gap-6 text-sm text-gray-500">
               <a href="#" className="hover:text-accent-purple transition-colors">

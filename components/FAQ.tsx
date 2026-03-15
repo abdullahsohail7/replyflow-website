@@ -9,7 +9,7 @@ export default function FAQ() {
   const faqs = [
     {
       question: 'Is it safe to let AI auto-reply to reviews?',
-      answer: 'Absolutely. ReplyFlow uses advanced AI trained on millions of review responses. You can choose to approve replies before posting or enable auto-post mode. Either way, our AI generates professional, contextually appropriate responses that match your brand voice.',
+      answer: 'Absolutely. ReplAI uses advanced AI trained on millions of review responses. You can choose to approve replies before posting or enable auto-post mode. Either way, our AI generates professional, contextually appropriate responses that match your brand voice.',
     },
     {
       question: 'Can I approve replies before they go live?',
@@ -25,11 +25,11 @@ export default function FAQ() {
     },
     {
       question: 'What if I receive a negative review?',
-      answer: 'ReplyFlow sends instant alerts for negative reviews so you can address them quickly. The AI generates empathetic, solution-focused responses. For sensitive situations, you can always review and customize the reply before posting.',
+      answer: 'ReplAI sends instant alerts for negative reviews so you can address them quickly. The AI generates empathetic, solution-focused responses. For sensitive situations, you can always review and customize the reply before posting.',
     },
     {
       question: 'Do you offer a free trial?',
-      answer: 'Yes! We offer a 14-day free trial with full access to all features. No credit card required to start. You can test ReplyFlow risk-free and see the results for yourself.',
+      answer: 'Yes! We offer a 14-day free trial with full access to all features. No credit card required to start. You can test ReplAI risk-free and see the results for yourself.',
     },
     {
       question: 'Can I cancel anytime?',
@@ -37,7 +37,7 @@ export default function FAQ() {
     },
     {
       question: 'How quickly does the AI respond to new reviews?',
-      answer: 'ReplyFlow monitors your Google Business Profile in real-time. When a new review is posted, our AI generates a response within 2-5 seconds. You\'ll receive an instant notification to approve it (or it auto-posts if that\'s enabled).',
+      answer: 'ReplAI monitors your Google Business Profile in real-time. When a new review is posted, our AI generates a response within 2-5 seconds. You\'ll receive an instant notification to approve it (or it auto-posts if that\'s enabled).',
     },
   ];
 
@@ -56,7 +56,7 @@ export default function FAQ() {
             <span className="gradient-text">Questions</span>
           </h2>
           <p className="text-xl text-gray-600 text-balance">
-            Everything you need to know about ReplyFlow.
+            Everything you need to know about ReplAI.
           </p>
         </motion.div>
 

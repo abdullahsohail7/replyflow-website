@@ -8,37 +8,37 @@ export default function Comparison() {
       feature: 'Response Time',
       manual: '2-3 days',
       agency: '24-48 hours',
-      replyflow: '2.5 seconds',
+      replai: '2.5 seconds',
     },
     {
       feature: 'Cost per Month',
       manual: 'Your time + stress',
       agency: '$500 - $2,000',
-      replyflow: 'From $19',
+      replai: 'From $19',
     },
     {
       feature: 'Response Rate',
       manual: '20-40%',
       agency: '60-80%',
-      replyflow: '100%',
+      replai: '100%',
     },
     {
       feature: 'Brand Voice Consistency',
       manual: 'Varies',
       agency: 'Depends on writer',
-      replyflow: 'Always consistent',
+      replai: 'Always consistent',
     },
     {
       feature: 'Available 24/7',
       manual: '✗',
       agency: '✗',
-      replyflow: '✓',
+      replai: '✓',
     },
     {
       feature: 'Scalability',
       manual: 'Very limited',
       agency: 'Limited',
-      replyflow: 'Unlimited',
+      replai: 'Unlimited',
     },
   ];
 
@@ -53,10 +53,10 @@ export default function Comparison() {
           className="text-center mb-16"
         >
           <h2 className="text-5xl font-bold mb-6 text-balance">
-            Why <span className="gradient-text">ReplyFlow</span> Wins
+            Why <span className="gradient-text">ReplAI</span> Wins
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
-            See how ReplyFlow compares to traditional solutions.
+            See how ReplAI compares to traditional solutions.
           </p>
         </motion.div>
 
@@ -72,7 +72,7 @@ export default function Comparison() {
             <div className="font-semibold text-gray-500">Feature</div>
             <div className="font-semibold text-center">Manual Replies</div>
             <div className="font-semibold text-center">Hiring Agency</div>
-            <div className="font-semibold text-center gradient-text">ReplyFlow AI</div>
+            <div className="font-semibold text-center gradient-text">ReplAI</div>
           </div>
 
           {/* Table Rows */}
@@ -91,7 +91,7 @@ export default function Comparison() {
               <div className="text-center text-sm text-gray-600">{row.manual}</div>
               <div className="text-center text-sm text-gray-600">{row.agency}</div>
               <div className="text-center text-sm font-semibold text-accent-purple">
-                {row.replyflow}
+                {row.replai}
               </div>
             </motion.div>
           ))}
@@ -106,7 +106,7 @@ export default function Comparison() {
           className="text-center mt-12"
         >
           <p className="text-gray-600 mb-6">
-            Join thousands of businesses already using ReplyFlow
+            Join thousands of businesses already using ReplAI
           </p>
           <button className="px-8 py-4 bg-[#111111] text-white rounded-full text-base font-semibold hover:bg-[#222222] transition-all hover:scale-105 shadow-lg">
             Start Your Free Trial

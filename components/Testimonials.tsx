@@ -9,7 +9,7 @@ export default function Testimonials() {
       role: 'Owner',
       company: 'La Rosa Restaurant',
       image: '👩‍🍳',
-      quote: 'ReplyFlow has been a game-changer. We went from responding to 30% of reviews to 100% — and our rating improved from 4.2 to 4.8 stars in just 3 months.',
+      quote: 'ReplAI has been a game-changer. We went from responding to 30% of reviews to 100% — and our rating improved from 4.2 to 4.8 stars in just 3 months.',
       gradient: 'from-accent-purple to-accent-coral',
     },
     {
@@ -17,7 +17,7 @@ export default function Testimonials() {
       role: 'Practice Manager',
       company: 'Sunrise Dental',
       image: '👨‍⚕️',
-      quote: 'As a busy dental practice, we simply didn\'t have time to respond to every review. ReplyFlow does it for us instantly, and the responses are genuinely thoughtful.',
+      quote: 'As a busy dental practice, we simply didn\'t have time to respond to every review. ReplAI does it for us instantly, and the responses are genuinely thoughtful.',
       gradient: 'from-accent-coral to-accent-teal',
     },
     {
@@ -25,7 +25,7 @@ export default function Testimonials() {
       role: 'Digital Marketing Director',
       company: 'Apex Marketing Agency',
       image: '👩‍💼',
-      quote: 'We manage 40+ client locations. ReplyFlow reduced our review management workload by 90%. It\'s the best investment we\'ve made this year.',
+      quote: 'We manage 40+ client locations. ReplAI reduced our review management workload by 90%. It\'s the best investment we\'ve made this year.',
       gradient: 'from-accent-teal to-accent-purple',
     },
   ];
@@ -45,7 +45,7 @@ export default function Testimonials() {
             <span className="gradient-text">Thousands</span> of Businesses
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
-            See what our customers have to say about ReplyFlow.
+            See what our customers have to say about ReplAI.
           </p>
         </motion.div>
 

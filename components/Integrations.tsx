@@ -57,7 +57,7 @@ export default function Integrations() {
             <span className="gradient-text">Your Workflow</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto text-balance">
-            Connect ReplyFlow with the tools you already use every day.
+            Connect ReplAI with the tools you already use every day.
           </p>
         </motion.div>
 

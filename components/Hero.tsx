@@ -34,7 +34,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl text-gray-600 mb-10 text-balance max-w-2xl mx-auto"
           >
-            ReplyFlow uses AI to read, understand, and respond to Google reviews in seconds.
+            ReplAI uses AI to read, understand, and respond to Google reviews in seconds.
           </motion.p>
 
           <motion.div

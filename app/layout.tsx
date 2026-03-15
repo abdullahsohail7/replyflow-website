@@ -9,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "ReplyFlow - AI Google Review Reply Automation",
-  description: "Turn every Google review into a professional response — automatically. ReplyFlow uses AI to read, understand, and respond to Google reviews in seconds.",
+  title: "ReplAI - AI Google Review Reply Automation",
+  description: "Turn every Google review into a professional response — automatically. ReplAI uses AI to read, understand, and respond to Google reviews in seconds.",
 };
 
 export default function RootLayout({
